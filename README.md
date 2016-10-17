@@ -1,4 +1,4 @@
-# Analysis of a list installed npm packages
+# Analysis of a list of installed npm packages
 
 This simple script parses your `npm ls` output and returns JSON with list of packages and thier versions sorted by number of different versions or by total instances of package.
 
