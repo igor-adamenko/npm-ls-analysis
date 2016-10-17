@@ -4,7 +4,7 @@ This simple script parses your `npm ls` output and returns JSON with list of pac
 
 ## Usage
 
-```
+```sh
 $ npm ls | python ./npm-ls-analysis.py [--total-first]
 ```
 
@@ -12,7 +12,7 @@ If key `--total-first` is set, script sorts JSON at first by total instances and
 
 ## Example
 
-```
+```sh
 $ npm ls | python ./npm-ls-analysis.py
 {
   "count": 6920,
@@ -54,7 +54,7 @@ $ npm ls | python ./npm-ls-analysis.py
 ...
 ```
 
-```
+```sh
 $ npm ls | python ./npm-ls-analysis.py --total-first
 {
   "count": 6920,
